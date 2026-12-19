@@ -196,9 +196,12 @@ h1 span,
   justify-content: center;
   gap: 21px;
   padding: 0 19px;
+  border: 0;
   border-radius: 28px;
   font-size: 12px;
   font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
   transition: transform .2s ease, background .2s ease;
 }
 
